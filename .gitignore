@@ -1,0 +1,9 @@
+# Large media stays out of GitHub (100 MB file limit)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.aep
+Adobe After Effects Auto-Save/
+*Logs/
