@@ -1,6 +1,6 @@
 # الحلقة 1 — الباب اللي جنبك
 
-> ⚠️ **نسخة قديمة:** فيها شكل الشخصيات القديم. البرومبتس المعتمدة للحلقة 1 بـ `higgsfield/ep01_clip_prompts.md`.
+> ⚠️ **نسخة قديمة:** فيها شكل الشخصيات القديم. البرومبتس المعتمدة للحلقة 1 بـ `higgsfield/ep01_final_3videos.md`.
 
 6 كليبات × 10 ث · 9:16 · Seedance 2.0
 المراجع: image_1 = `references/01_naqiya.png` · image_2 = `references/02_alia.png` · image_3 = `references/03_nouran_child.png`
