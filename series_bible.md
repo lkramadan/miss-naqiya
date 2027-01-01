@@ -28,9 +28,9 @@
 
 | # | الملف | الشخصية | الوصف الثابت (EN) |
 |---|---|---|---|
-| image_1 | `references/01_naqiya.png` | المس نقيّة | Teacher Naqiya: full-figured woman, cream hijab with dusty-rose floral print and patterned border, pinned at the chin; long dark teal button-front coat-dress; thick dark eyebrows; black flat shoes |
-| image_2 | `references/02_alia.png` | المس عالية | Teacher Alia: slim woman, plain beige long hijab draped to the chest with a pearl pin at the chin; long navy button-front coat-dress; small mole on left cheek; brown shoes |
-| image_3 | `references/03_nouran_child.png` | نوران (الحلقات 1–6) | Nouran: small figure with a glossy dark-brown bob and straight bangs; royal-blue school pinafore with collar, belt and pleated skirt over a white shirt; white knee socks; black Mary-Jane shoes |
+| image_1 | `episodes/ep01/higgsfield/pictures_v2/12_naqiya_SHEET.png` | المس نقيّة | Teacher Naqiya: very short, stout woman with a round full face and very thick dark eyebrows; cream hijab with burgundy roses and a burgundy patterned border, one pearl pin under the chin; long dark teal-navy jilbab with covered buttons and embroidered cuffs; black shoes; a sly, smug look |
+| image_2 | `episodes/ep01/higgsfield/pictures_v2/06_alia_SHEET.png` | المس عالية | Teacher Alia: tall, slim woman; large plain beige hijab covering all of her hair; long navy button-front jilbab; small mole below the lower lip; brown flat shoes |
+| image_3 | `episodes/ep01/higgsfield/pictures_v2/09_nouran_SHEET.png` | نوران (الحلقات 1–6) | Nouran: small figure with a short dark-brown bob and straight bangs to the eyebrows; plain royal-blue school dress with a navy-edged rounded collar, two navy ribbon ties and navy buttons, no belt; white tights; white sneakers |
 | image_4 | `references/04_nouran_adult.png` | نوران الكبيرة (7–10) | Nouran: woman in a taupe wrapped hijab, navy tailored blazer and wide trousers, cream silk blouse, gold watch |
 
 **شخصيات لسا بدها صور مرجعية (نولّدها قبل الحلقات المعنية):**

@@ -51,6 +51,6 @@ about ten classmates in identical plain royal-blue school dresses with navy-edge
 a few pupils in plain royal-blue school dresses with navy-edged collars and white tights
 ```
 
-> بعد ما تعمل الشيت الجديد، ارفعه بالكليبات مكان `06_nouran_SHEET.png`.
+> ✅ الخطوات كلها انعملت: الشيت الجديد `pictures_v2/09_nouran_SHEET.png`، وسطر الطالبات تعدّل بالكليبات.
 
 **المصادر:** المريول بمدارس الحكومة أزرق للابتدائي، حسب [المملكة](https://www.almamlakatv.com/news/24735-35-مليون-دينار-انفاق-سنوي-على-مستلزمات-مدرسية) و[Jordan Times](https://jordantimes.com/node/265351).
