@@ -17,7 +17,7 @@
 
 ---
 
-## فيديو 1 — Cinema Studio 4.0 — 30 ث
+## فيديو 1 — Happy Wan — 30 ث (النسخة النهائية؛ كلامها أوضح من نسخة Cinema Studio)
 
 **References:** 1 = `pictures/10_location_classroom.png` · 2 = `pictures_v2/06_alia_SHEET.png` · 3 = `pictures_v2/09_nouran_SHEET.png` · 4 = `pictures/12_prop_report_card.png`
 

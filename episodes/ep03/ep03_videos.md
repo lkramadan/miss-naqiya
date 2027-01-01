@@ -22,6 +22,7 @@ Nouran = image reference 4: small, the top of her head at Alia's chest; short da
 Naqiya = image reference 5: very short and stout, the top of her head only at Alia's shoulder; round full face, very thick dark eyebrows; cream hijab with burgundy roses pinned under the chin with one pearl; long loose dark teal-navy jilbab with covered buttons; black shoes. Smug, sweet on the surface, sly underneath.
 Each character reference is a sheet with views of one same person: she appears once in the frame, never as a split panel. Faces, hijabs, hair and clothes stay identical to the references in every shot.
 Classmates: about ten pupils in the same royal-blue dresses and white tights, with faces and hair different from Nouran's. They never speak words. They are in the classroom shots only.
+All pupils are female: every classmate has long dark hair in braids, a ponytail or a bun; no one with short hair except Nouran, no boys.
 Prop: one thick maths workbook with a plain green cover, the same book in every shot; its pages show only blurred unreadable pencil lines.
 
 SHOT 1 (0.0-3.5s), classroom, medium wide gliding along the front row: Naqiya turns from the chalkboard, soft unreadable chalk strokes on it, toward the class; before anyone moves Nouran's arm shoots straight up, one finger raised.
@@ -78,6 +79,7 @@ Nouran = image reference 4: small, the top of her head at Alia's chest; short da
 Naqiya = image reference 5: very short and stout, the top of her head only at Alia's shoulder; round full face, very thick dark eyebrows; cream hijab with burgundy roses pinned under the chin with one pearl; long loose dark teal-navy jilbab with covered buttons; black shoes. Smug, sweet on the surface, sly underneath.
 Each character reference is a sheet with views of one same person: she appears once in the frame, never as a split panel. Faces, hijabs, hair and clothes stay identical to the references in every shot.
 Classmates: about ten pupils in the same royal-blue dresses and white tights, with faces and hair different from Nouran's. They never speak words. They are in shots 1 to 3 only.
+All pupils are female: every classmate has long dark hair in braids, a ponytail or a bun; no one with short hair except Nouran, no boys.
 Prop: one thick maths workbook with a plain green cover, the same book in every shot; its pages show only blurred unreadable pencil lines.
 
 SHOT 1 (0.0-8.0s), classroom, medium wide gliding sideways: a line of classmates stands at the teacher's desk with open copybooks while Naqiya marks them. Nouran stays alone at her desk, one hand pressed on the closed green workbook. Naqiya lifts her head and looks at her.

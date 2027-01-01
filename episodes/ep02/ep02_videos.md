@@ -4,11 +4,11 @@
 
 **الطريقة الموفّرة:** ولّد على 480p، وبعدها كبّر نفس الفيديو لـ1080p بأداة Topaz (حوالي 5 كريدت لكل 16 ثانية). التكلفة المكتوبة تحت لو ولّدت مباشرة على 1080p.
 
-Cinema Studio 4: mode = omni_reference · Happy Wan: mode = generate. مسارات الصور اللي بتبدأ بـ `ep01/` جوّا فولدر `episodes/`.
+Happy Wan: mode = generate. مسارات الصور اللي بتبدأ بـ `ep01/` جوّا فولدر `episodes/`.
 
 ---
 
-## فيديو 1 — حصّة العربي — Cinema Studio 4.0 — 30 ث — 480 كريدت
+## فيديو 1 — حصّة العربي — Happy Wan — 30 ث
 
 **References بالترتيب:** 1 = `references/locations/classroom_2b.png` · 2 = `ep01/higgsfield/pictures_v2/09_nouran_SHEET.png` · 3 = `ep01/higgsfield/pictures_v2/12_naqiya_SHEET.png`
 
@@ -20,6 +20,7 @@ Nouran = image reference 2: small, the top of her head at Alia's chest; short da
 Naqiya = image reference 3: very short and stout, the top of her head only at Alia's shoulder; round full face, very thick dark eyebrows; cream hijab with burgundy roses pinned under the chin with one pearl; long loose dark teal-navy jilbab with covered buttons; black shoes. Smug, sweet on the surface, sly underneath.
 Each character reference is a sheet with views of one same person: she appears once in the frame, never as a split panel. Faces, hijabs, hair and clothes stay identical to the references in every shot.
 Classmates: about ten pupils in the same royal-blue dresses and white tights, with faces and hair different from Nouran's. They never speak words.
+All pupils are female: every classmate has long dark hair in braids, a ponytail or a bun; no one with short hair except Nouran, no boys.
 
 SHOT 1 (0.0-7.0s), wide gliding to medium: from behind the back row the camera glides forward between the desks. Naqiya finishes writing on the chalkboard, only soft unreadable chalk strokes, turns around to the class and dusts her hands. The classmates and Nouran bend over their copybooks.
 Naqiya to the class (1.8-6.5s), a woman's voice, full and confident, brisk: "يلا يا بنات، كل وحدة تحطّلي كل كلمة من هدول بجملة مفيدة."
