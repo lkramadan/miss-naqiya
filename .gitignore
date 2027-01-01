@@ -7,3 +7,6 @@
 *.aep
 Adobe After Effects Auto-Save/
 *Logs/
+
+# تجارب 480p (محلية بس)
+videos_480p/
